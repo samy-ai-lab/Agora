@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Avis sur le lieu Agora</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=Figtree:wght@400..800&display=swap">
+  <link rel="stylesheet" href="css/agora.css">
+  <link rel="stylesheet" href="css/avis.css">
+</head>
+<body>
+  <main class="wrap">
+    <section id="avis" class="avis" aria-labelledby="avis-titre">
+
+      <div class="avis-entete">
+        <h2 id="avis-titre">Avis sur le lieu</h2>
+        <div class="moyenne">
+          <span class="moyenne-note" id="moyenne-note">–</span>
+          <span class="etoiles-affichage" id="moyenne-etoiles" aria-hidden="true"></span>
+          <span class="mute" id="nb-avis">Aucun avis</span>
+        </div>
+      </div>
+
+      <ul class="liste-avis" id="liste-avis"></ul>
+
+      <form class="carte form-avis" id="form-avis">
+        <h3>Donner votre avis</h3>
+
+        <fieldset class="notation">
+          <legend class="lbl">Votre note</legend>
+          <div class="etoiles">
+            <button type="button" class="etoile" data-note="1" aria-label="1 étoile sur 5" aria-pressed="false">★</button>
+            <button type="button" class="etoile" data-note="2" aria-label="2 étoiles sur 5" aria-pressed="false">★</button>
+            <button type="button" class="etoile" data-note="3" aria-label="3 étoiles sur 5" aria-pressed="false">★</button>
+            <button type="button" class="etoile" data-note="4" aria-label="4 étoiles sur 5" aria-pressed="false">★</button>
+            <button type="button" class="etoile" data-note="5" aria-label="5 étoiles sur 5" aria-pressed="false">★</button>
+          </div>
+          <p class="mute" id="note-texte" aria-live="polite">Aucune note choisie</p>
+        </fieldset>
+
+        <div>
+          <label class="lbl" for="asso">Votre association</label>
+          <input class="champ" id="asso" name="asso" required>
+        </div>
+
+        <div>
+          <label class="lbl" for="commentaire">Votre commentaire</label>
+          <textarea class="champ" id="commentaire" name="commentaire" required></textarea>
+        </div>
+
+        <p class="erreur" id="erreur" role="alert"></p>
+
+        <button class="btn" type="submit">Publier mon avis</button>
+      </form>
+
+    </section>
+  </main>
+
+  <script src="js/avis.js"></script>
+</body>
+</html>

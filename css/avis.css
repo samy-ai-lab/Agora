@@ -19,7 +19,7 @@
 .moyenne {
   display: flex;
   align-items: center;
-  gap: var(--espace-2);
+  gap: var(--espace-3);
 }
 
 .moyenne-note {
@@ -28,3 +28,4 @@
   font-weight: 800;
   font-stretch: 78%;
 }
+
