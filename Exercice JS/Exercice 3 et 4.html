@@ -23,11 +23,12 @@
       paragraphes[i].style.color = "red";
     }
 
-    // Exercice 4
+    // Exo 4
     var champ = document.getElementById("champ");
     var bouton = document.getElementById("bouton");
 
-    bouton.addEventListener("click", function() {
+    bouton.addEventListener("click", 
+     function() {
       var nouveauLi = document.createElement("li");
       nouveauLi.textContent = champ.value;
       ul.appendChild(nouveauLi);
