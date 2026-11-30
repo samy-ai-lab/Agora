@@ -1,0 +1,9 @@
+CREATE DATABASE cours;
+
+USE cours;
+
+CREATE TABLE users (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  nom VARCHAR(100),
+  email VARCHAR(150)
+);
