@@ -8,7 +8,7 @@ $fonction = $_GET["fonction"] ?? "liste";
 
 switch ($fonction) {
     case "liste":
-        $capteurs = listeCapteurs();                       // appel au modèle
+        $capteurs = listeCapteurs();
         $titre = "Liste des capteurs";
         require __DIR__ . "/../vues/capteurs_liste.php";
         break;
