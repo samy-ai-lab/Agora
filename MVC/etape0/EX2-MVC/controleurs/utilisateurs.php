@@ -8,9 +8,9 @@ $fonction = $_GET["fonction"] ?? "liste";
 
 switch ($fonction) {
     case "liste":
-        $utilisateurs = listeUtilisateurs();               // appel au modèle
+        $utilisateurs = listeUtilisateurs();
         $titre = "Liste des utilisateurs";
-        $succes = isset($_GET["inscrit"]);                 // message après une inscription réussie
+        $succes = isset($_GET["inscrit"]);
         require __DIR__ . "/../vues/utilisateurs_liste.php";
         break;
 
